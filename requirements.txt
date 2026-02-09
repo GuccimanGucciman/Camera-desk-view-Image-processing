@@ -1,0 +1,4 @@
+opencv-python
+numpy
+pygame
+# pybooklid  # Custom/Local dependency for macOS Lid Angle sensor
